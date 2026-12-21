@@ -1,0 +1,9 @@
+#EXTM3U
+#EXT-X-STREAM-INF:BANDWIDTH=4500000,RESOLUTION=1920x1080
+https://aged-shape-86e8.123tvapp7.workers.dev/?url=https%3A%2F%2Flb.brokerxxxxxhls.top%2Fs%2FT7YoIAK9IZDm4PapUx2TtiDLOYJmOHwS%2F1797897973%2Fevent00122%2Ffull.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=2500000,RESOLUTION=1280x720
+https://aged-shape-86e8.123tvapp7.workers.dev/?url=https%3A%2F%2Flb.brokerxxxxxhls.top%2Fs%2FT7YoIAK9IZDm4PapUx2TtiDLOYJmOHwS%2F1797897973%2Fevent00122%2Fhd.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=800000,RESOLUTION=854x480
+https://aged-shape-86e8.123tvapp7.workers.dev/?url=https%3A%2F%2Flb.brokerxxxxxhls.top%2Fs%2FT7YoIAK9IZDm4PapUx2TtiDLOYJmOHwS%2F1797897973%2Fevent00122%2Fsd.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=200000,RESOLUTION=426x240
+https://aged-shape-86e8.123tvapp7.workers.dev/?url=https%3A%2F%2Flb.brokerxxxxxhls.top%2Fs%2FT7YoIAK9IZDm4PapUx2TtiDLOYJmOHwS%2F1797897973%2Fevent00122%2Flowest.m3u8
